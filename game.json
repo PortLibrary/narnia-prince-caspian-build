@@ -1,0 +1,13 @@
+{
+  "repo": "PrinceCaspianiOS",
+  "revision": "a08a59aad66eac9521c2b9c32cc0d6c795648c40",
+  "title": "The Chronicles of Narnia: Prince Caspian",
+  "disc": "1",
+  "media": "21878591",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "ed6945a369eeae462952b4b0d7872f91a80971f6fe38ed2a3c341c214b7b714c"
+    }
+  ]
+}
